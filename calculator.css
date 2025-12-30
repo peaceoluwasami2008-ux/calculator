@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(73, 71, 71);
+}
+
+.calculate{
+    display: grid;
+    grid-template-columns: repeat(4, 30px);
+    gap: 8px;
+}
+input{
+    width: 140px;
+    height: 80px;
+    margin-bottom: 30px;
+}
+.container{
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgb(22, 22, 22);
+    background: linear-gradient(to Bottom, #cfcfcf, #df71c3);
+}
